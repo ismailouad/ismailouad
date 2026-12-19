@@ -1,0 +1,17 @@
+<svg width="860" height="56" viewBox="0 0 860 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footLine" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#30363d" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#30363d" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#30363d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="120" y1="10" x2="740" y2="10" stroke="url(#footLine)" stroke-width="1"/>
+  <circle cx="318" cy="36" r="1.2" fill="#8b949e" opacity="0.6"/>
+  <circle cx="542" cy="36" r="1.2" fill="#8b949e" opacity="0.6"/>
+  <text x="430" y="40" text-anchor="middle"
+        font-family="'SF Mono', ui-monospace, 'Cascadia Code', Menlo, Monaco, Consolas, monospace"
+        font-size="11" letter-spacing="3" fill="#6e7681">
+    ✦  ISMAILOUAD  ·  STILL ON THE JOURNEY  ✦
+  </text>
+</svg>
