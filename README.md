@@ -28,12 +28,11 @@
 
 Hi, I'm **Ismail** (`Smile_Wdps`) — a **second-year CPGE student** driven by curiosity and a quiet obsession with how intelligence works.
 
-Outside of classes, I spend my time exploring the edges of **AI capabilities**, building projects from scratch, and experimenting with **training LLMs**. Much like Frieren's journey, I enjoy taking the long road — learning deeply, collecting knowledge along the way, and building things worth remembering.
+Outside of classes, I spend my time exploring the edges of **AI capabilities**, building projects from scratch, and experimenting with **training LLMs**. I enjoy taking the long road — learning deeply, collecting knowledge along the way, and building things worth remembering.
 
-- **Studying** — 2nd year in *Classes Préparatoires aux Grandes Écoles (CPGE)*
+- **Studying** — 2nd year in *(CPGE)*
 - **Exploring** — AI capabilities, architectures, and **training LLMs**
 - **Building** — Personal experiments & side projects
-- **Watching** — Big anime fan (*Frieren: Beyond Journey's End* is a favorite)
 
 <br clear="right" />
 
